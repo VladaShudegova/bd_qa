@@ -1,0 +1,273 @@
+{
+  "main": {
+    "id": "ffb24c2ebd87e566",
+    "type": "split",
+    "children": [
+      {
+        "id": "aaf4469ebd1b1660",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4503534c781494cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Roadmap QA  IT_Punk/Неделя 1/День 5 - ДОБИВАЕМ ТЕОРИЮ.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "День 5 - ДОБИВАЕМ ТЕОРИЮ"
+            }
+          },
+          {
+            "id": "78ce403a5224f3d9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Roadmap QA  IT_Punk/Доп конспект.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Доп конспект"
+            }
+          },
+          {
+            "id": "4c17d9265f0d1e5b",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "картинки/Pasted image 20261130004712.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261130004712"
+            }
+          },
+          {
+            "id": "9c4c8466986817ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Roadmap QA  IT_Punk/Неделя 1/День 1 - РАБОТА В QA.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "День 1 - РАБОТА В QA"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6d80fe1e379304cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "3301eab2e16cf87b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d5f8baa407b1c1d0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "ae6c6d541f172c5d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "acf0e2a8be69a83d",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "081a776fa7d2f3a8",
+    "type": "split",
+    "children": [
+      {
+        "id": "5e92837770e30586",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02cac68b91f30d51",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Главы курса Тестирование ПО/Методы проектирования тестов, основанные на опыте.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Методы проектирования тестов, основанные на опыте"
+            }
+          },
+          {
+            "id": "44f73c4846cd1fea",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Главы курса Тестирование ПО/Методы проектирования тестов, основанные на опыте.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Методы проектирования тестов, основанные на опыте"
+            }
+          },
+          {
+            "id": "abbee492ebb08f8a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "df75f1f97ee7df6b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "42bc285639a665ec",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Главы курса Тестирование ПО/Методы проектирования тестов, основанные на опыте.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Методы проектирования тестов, основанные на опыте"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "markdown-table-editor:Open Markdown Table Editor": false
+    }
+  },
+  "active": "d5f8baa407b1c1d0",
+  "lastOpenFiles": [
+    "картинки/Pasted image 20261125200239.png",
+    "Roadmap QA  IT_Punk/Неделя 1/День 5 - ДОБИВАЕМ ТЕОРИЮ.md",
+    "картинки/Pasted image 20261130004712.png",
+    "картинки/Pasted image 20261130004316.png",
+    "картинки/Pasted image 20261130004303.png",
+    "картинки/Pasted image 20261130004257.png",
+    "картинки/Pasted image 20261130004255.png",
+    "1. Главы курса Тестирование ПО/2. Техники тестирования.md",
+    "Roadmap QA  IT_Punk/Неделя 1/День 1 - РАБОТА В QA.md",
+    "Roadmap QA  IT_Punk/Доп конспект.md",
+    "Roadmap QA  IT_Punk/Неделя 1/День 4 - ТРЕБОВАНИЯ ПРОВЕРКИ И БАГИ.md",
+    "картинки/Pasted image 20261125201150.png",
+    "картинки/Pasted image 20261125200258.png",
+    "картинки/Pasted image 20261125200248.png",
+    "Roadmap QA  IT_Punk/Неделя 1/День 3 - РАЗБИРАЕМСЯ, КАК ТЕСТИРУЮТ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/День 2 - ОСНОВЫ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/0 Предысловие.md",
+    "картинки/Pasted image 20250818022607.png",
+    "1. Главы курса Тестирование ПО/4. Классификация видов тестирования.md",
+    "1. Главы курса Тестирование ПО/3. Процесс разработки тестов.md",
+    "1. Главы курса Тестирование ПО/1. Методы проектирования тестов, основанные на опыте.md",
+    "2. Курс по SQL/Схемы запросов.md",
+    "2. Курс по SQL/Материалы.md",
+    "Roadmap QA  IT_Punk/Неделя 1",
+    "Roadmap QA  IT_Punk",
+    "JOIN.md",
+    "Справка. Словарик.md",
+    "Литература.md",
+    "2. Курс по SQL",
+    "3. Selenium/Что такое селениум?.md",
+    "3. Selenium",
+    "картинки",
+    "1. Главы курса Тестирование ПО/6. Continuous integration (CI).md",
+    "1. Главы курса Тестирование ПО/5. Тестовая документация.md",
+    "фото.md",
+    "1. Главы курса Тестирование ПО",
+    "посмотри.md",
+    "Книги/Тестирование программного обеспечения. Базовый курс – Святослав Куликов.pdf",
+    "Книги/Как тестируют в Google.epub",
+    "Книги"
+  ]
+}
