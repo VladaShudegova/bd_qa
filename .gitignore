@@ -1,0 +1,35 @@
+# Специфичные файлы Obsidian
+.obsidian/workspace.json
+.obsidian/graph.json
+.obsidian/sync-local-settings.json
+
+# Настройки плагинов и тем (опционально)
+# Раскомментируйте строки ниже, если не хотите синхронизировать плагины
+# .obsidian/plugins/
+# .obsidian/themes/
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Конфиденциальные данные
+.env
+
+# Файлы и папки macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Скрытые системные директории
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Локальные файлы iCloud (если хранилище в облаке)
+*.icloud
