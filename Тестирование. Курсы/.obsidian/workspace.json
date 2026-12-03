@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Roadmap QA  IT_Punk/Неделя 4 (Практика)/День 1 - DevTools.md",
+                "file": "Литература.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "День 1 - DevTools"
+              "title": "Литература"
             }
           },
           {
@@ -231,6 +231,10 @@
   },
   "active": "4c17d9265f0d1e5b",
   "lastOpenFiles": [
+    "Книги/Software Testing - Base Course (Svyatoslav Kulikov) - 3rd edition - RU.pdf",
+    "Книги/A_Practitioner_s_Guide_to_Software_Test_Design.pdf",
+    "Книги/Roman_Savin_-_Testirovanie-dot-com.pdf",
+    "Roadmap QA  IT_Punk/Неделя 4 (Практика)/День 1 - DevTools.md",
     "Pasted image 20261201210454.png",
     "Pasted image 20261201202520.png",
     "Pasted image 20261201202459.png",
@@ -241,7 +245,6 @@
     "Pasted image 20261201201341.png",
     "Pasted image 20261201201231.png",
     "2. Курс по SQL/Материалы.md",
-    "Roadmap QA  IT_Punk/Неделя 4 (Практика)/День 1 - DevTools.md",
     "Roadmap QA  IT_Punk/Неделя 4 (Практика)",
     "3. Selenium/Что такое селениум.md",
     "3. Selenium/Что такое селениум?.md",
@@ -250,7 +253,6 @@
     "Справка. Словарик.md",
     "JOIN.md",
     "картинки/Pasted image 20261130004712.png",
-    "картинки/Pasted image 20261125200239.png",
     "Roadmap QA  IT_Punk/Неделя 1/День 5 - ДОБИВАЕМ ТЕОРИЮ.md",
     "1. Главы курса Тестирование ПО/2. Техники тестирования.md",
     "Roadmap QA  IT_Punk/Неделя 1/День 1 - РАБОТА В QA.md",
@@ -272,8 +274,6 @@
     "фото.md",
     "1. Главы курса Тестирование ПО",
     "посмотри.md",
-    "Книги/Тестирование программного обеспечения. Базовый курс – Святослав Куликов.pdf",
-    "Книги/Как тестируют в Google.epub",
-    "Книги"
+    "Книги/Тестирование программного обеспечения. Базовый курс – Святослав Куликов.pdf"
   ]
 }
