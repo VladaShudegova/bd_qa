@@ -76,12 +76,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Roadmap QA  IT_Punk/Неделя 1/День 7 - Практика.md",
+                "file": "Roadmap QA  IT_Punk/Неделя 1/✅ День 7 - Практика.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "День 7 - Практика"
+              "title": "✅ День 7 - Практика"
             }
           },
           {
@@ -98,7 +98,8 @@
               "title": "✅ День 4 - БАГ-РЕПОРТ"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -265,10 +266,22 @@
   },
   "active": "1218de55bebd2106",
   "lastOpenFiles": [
+    "Roadmap QA  IT_Punk/Неделя 2/День 7 - ПРАКТИКА.md",
+    "Roadmap QA  IT_Punk/Неделя 2/День 6 - РАЗБОР СВОИХ РАБОТ.md",
+    "Roadmap QA  IT_Punk/Неделя 2/✅ День 1 - ТЕСТ-ДИЗАЙН.md",
+    "Roadmap QA  IT_Punk/Неделя 2/✅ 0 Предысловие.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ 0 Предысловие.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 1 - РАБОТА В QA.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 2 - ОСНОВЫ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 3 - РАЗБИРАЕМСЯ, КАК ТЕСТИРУЮТ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 4 - ТРЕБОВАНИЯ ПРОВЕРКИ И БАГИ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 5 - ДОБИВАЕМ ТЕОРИЮ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 6 - ПРОЦЕССЫ В КОМАНДЕ.md",
+    "Roadmap QA  IT_Punk/Неделя 1/✅ День 7 - Практика.md",
     "Roadmap QA  IT_Punk/Неделя 2/✅ День 4 - БАГ-РЕПОРТ.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 7 - Практика.md",
+    "Roadmap QA  IT_Punk/Неделя 2/День 5 - ТЕСТИРУЕМ САЙТ.md",
+    "1. Главы курса Тестирование ПО/4. Классификация видов тестирования.md",
     "Баг-репорты.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 1 - РАБОТА В QA.md",
     "Roadmap QA  IT_Punk/Неделя 2/День 1 - РАБОТА В QA.md",
     "Pasted image 20261206224644.png",
     "Pasted image 20261206224553.png",
@@ -276,11 +289,6 @@
     "Pasted image 20261206221518.png",
     "Pasted image 20261206221340.png",
     "Roadmap QA  IT_Punk/Неделя 4 (Практика)/День 1 - DevTools.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 5 - ДОБИВАЕМ ТЕОРИЮ.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 4 - ТРЕБОВАНИЯ ПРОВЕРКИ И БАГИ.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 3 - РАЗБИРАЕМСЯ, КАК ТЕСТИРУЮТ.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 2 - ОСНОВЫ.md",
-    "Roadmap QA  IT_Punk/Неделя 1/День 6 - ПРОЦЕССЫ В КОМАНДЕ.md",
     "Pasted image 20261203211556.png",
     "картинки/{C2EE6E5A-DA64-4C5C-A7EF-3D0A76EAC44F}.png",
     "картинки/{A17101C2-ABA8-42BF-A89E-EE3F534158BC}.png",
@@ -298,18 +306,11 @@
     "Справка. Словарик.md",
     "JOIN.md",
     "1. Главы курса Тестирование ПО/2. Техники тестирования.md",
-    "Roadmap QA  IT_Punk/Неделя 1/0 Предысловие.md",
-    "1. Главы курса Тестирование ПО/4. Классификация видов тестирования.md",
-    "1. Главы курса Тестирование ПО/3. Процесс разработки тестов.md",
-    "1. Главы курса Тестирование ПО/1. Методы проектирования тестов, основанные на опыте.md",
-    "2. Курс по SQL/Схемы запросов.md",
     "Roadmap QA  IT_Punk/Неделя 1",
     "Roadmap QA  IT_Punk",
     "2. Курс по SQL",
     "3. Selenium",
     "картинки",
-    "1. Главы курса Тестирование ПО/6. Continuous integration (CI).md",
-    "1. Главы курса Тестирование ПО/5. Тестовая документация.md",
     "1. Главы курса Тестирование ПО"
   ]
 }
